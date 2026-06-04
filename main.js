@@ -4,6 +4,10 @@
 
     var menu = document.getElementById("main-menu");
 
+    function analytics() {
+        return window.AlTechAnalytics || null;
+    }
+
     function escapeHtml(text) {
 
         return String(text || "")
@@ -312,6 +316,13 @@
 
                 toggle.setAttribute("aria-label", "Abrir menú");
 
+                var a = analytics();
+                var href = link.getAttribute("href") || "";
+                if (a && href.indexOf("#") === 0) {
+                    a.trackSectionView(href.replace("#", ""));
+                    a.trackCtaClick(link.textContent.trim(), "nav");
+                }
+
             });
 
         });
@@ -378,6 +389,11 @@
 
             }
 
+            var ga = analytics();
+            if (ga) {
+                ga.trackCatalogMode(mode);
+            }
+
         });
 
     });
@@ -410,8 +426,31 @@
 
             sel.value = val;
 
+            var ga = analytics();
+            if (ga) {
+                ga.trackQuoteClick(val, opt.textContent.trim());
+            }
+
         }
 
+    });
+
+    document.querySelectorAll(".hero-btns a, .nav-cta").forEach(function (cta) {
+        cta.addEventListener("click", function () {
+            var ga = analytics();
+            if (ga) {
+                ga.trackCtaClick(cta.textContent.trim(), cta.classList.contains("nav-cta") ? "header" : "hero");
+            }
+        });
+    });
+
+    document.querySelectorAll(".footer-social-link, .footer-contact a[href^='http'], .footer-contact a[href^='tel'], .footer-contact a[href^='mailto']").forEach(function (link) {
+        link.addEventListener("click", function () {
+            var ga = analytics();
+            if (ga) {
+                ga.trackOutbound(link.href, link.textContent.trim());
+            }
+        });
     });
 
 
@@ -530,6 +569,14 @@
 
                     populateTiposEmpresa();
 
+                    var gaOk = analytics();
+                    if (gaOk) {
+                        gaOk.trackLeadSuccess({
+                            empresa: empresa,
+                            tipo_empresa: tipoEmpresa
+                        });
+                    }
+
                 })
 
                 .catch(function (err) {
@@ -537,6 +584,11 @@
                     var msg = AlTechAPI.describeRequestError(err);
 
                     showFormFeedback("No se pudo guardar en el sistema: " + msg, "error");
+
+                    var gaErr = analytics();
+                    if (gaErr) {
+                        gaErr.trackLeadError(msg);
+                    }
 
                     console.warn("Lead API:", err);
 
