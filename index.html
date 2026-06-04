@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es-NI">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AL-Tecnology - Soluciones avanzadas de Punto de Venta (POS) y facturación en Nicaragua.">
+    <title>AL-Tecnology | POS & Facturación Nicaragua</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Fondo tecnológico (capa fija; el contenido va encima con z-index mayor) -->
+    <div class="page-tech-bg" aria-hidden="true">
+        <div class="page-tech-bg__grid"></div>
+        <svg class="page-tech-bg__silhouettes" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" fill="none" preserveAspectRatio="xMidYMid meet">
+            <g stroke="#E8C84A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M40 120h80M40 120v60M120 180h100M220 180v-40M220 140h70M40 240h200M290 240v80M290 320h120"/>
+                <circle cx="40" cy="120" r="5" fill="#E8C84A"/>
+                <circle cx="120" cy="180" r="5" fill="#E8C84A"/>
+                <circle cx="220" cy="140" r="5" fill="#E8C84A"/>
+                <circle cx="290" cy="320" r="5" fill="#E8C84A"/>
+                <circle cx="410" cy="320" r="5" fill="#E8C84A"/>
+                <rect x="480" y="60" width="180" height="130" rx="6"/>
+                <path d="M530 190h80M555 190v35h-20"/>
+                <path d="M620 340h200l10 14H610l10-14z"/>
+                <rect x="630" y="260" width="180" height="95" rx="5"/>
+                <rect x="140" y="340" width="52" height="95" rx="8"/>
+                <line x1="156" y1="352" x2="176" y2="352" stroke-width="1.8"/>
+                <rect x="720" y="80" width="72" height="72" rx="4"/>
+                <path d="M738 80v-16M756 80v-16M774 80v-16M792 80v-16"/>
+                <path d="M738 152v16M756 152v16M774 152v16M792 152v16"/>
+                <path d="M720 98h-16M720 116h-16M720 134h-16"/>
+                <path d="M792 98h16M792 116h16M792 134h16"/>
+                <path d="M360 420c40-40 105-40 145 0M375 435c28-28 74-28 102 0M390 450c16-16 42-16 58 0"/>
+                <rect x="60" y="400" width="140" height="48" rx="4"/>
+                <path d="M90 448v24h80v-24"/>
+                <path d="M800 380c60-80 140-80 200 0M820 400c45-55 115-55 160 0"/>
+            </g>
+        </svg>
+    </div>
+
+    <header class="main-header">
+        <nav class="container navbar">
+            <a href="#inicio" class="logo">AL-<span>TECNOLOGY</span></a>
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+            <ul id="main-menu" class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#mision-vision">Misión y visión</a></li>
+                <li><a href="#cobertura">Cobertura</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#contacto" class="nav-cta">Cotizar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Vista: Inicio -->
+        <section id="inicio" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="hero-kicker">Nicaragua</p>
+                    <h1>Sistemas POS para <span>Negocios Inteligentes</span></h1>
+                    <p>Digitaliza tu inventario y optimiza tus ventas con tecnología de facturación robusta disponible en todo el país.</p>
+                    <div class="hero-btns">
+                        <a href="#contacto" class="btn-primary">Solicitar demo</a>
+                        <a href="#mision-vision" class="btn-secondary">Conocer la empresa</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vista: Misión y visión -->
+        <section id="mision-vision" class="mv-section">
+            <div class="container">
+                <h2 class="section-title">Misión y <span>visión</span></h2>
+                <p class="section-lead">En <strong>AL-Tecnology</strong> impulsamos la transformación digital del comercio local con soluciones de punto de venta, hardware y soporte cercano.</p>
+
+                <div class="mv-grid">
+                    <article class="mv-card">
+                        <span class="mv-label">Misión</span>
+                        <h3>Impulsar tu operación diaria</h3>
+                        <p>Facilitar el crecimiento de las empresas mediante herramientas tecnológicas precisas, capacitación y acompañamiento constante para que vendas y factures con confianza.</p>
+                    </article>
+                    <article class="mv-card mv-card-accent">
+                        <span class="mv-label">Visión</span>
+                        <h3>Liderazgo en gestión comercial</h3>
+                        <p>Ser el referente en Nicaragua en automatización de inventarios y ecosistemas de gestión comercial, reconocidos por innovación y servicio en cada región.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vista: Mapa — presencia nacional -->
+        <section id="cobertura" class="coverage-section">
+            <div class="container">
+                <h2 class="section-title">Cobertura en <span>Nicaragua</span></h2>
+                <p class="section-lead">Puntos de referencia de atención y acompañamiento técnico a lo largo del territorio.</p>
+
+                <div class="coverage-layout">
+                    <aside class="map-legend" aria-label="Ciudades con presencia">
+                        <h3 class="legend-title">Presencia nacional</h3>
+                        <ul class="city-list">
+                            <li data-city="managua"><span class="city-dot"></span> Managua</li>
+                            <li data-city="leon"><span class="city-dot"></span> León</li>
+                            <li data-city="chinandega"><span class="city-dot"></span> Chinandega</li>
+                            <li data-city="esteli"><span class="city-dot"></span> Estelí</li>
+                            <li data-city="matagalpa"><span class="city-dot"></span> Matagalpa</li>
+                            <li data-city="juigalpa"><span class="city-dot"></span> Juigalpa (Chontales)</li>
+                            <li data-city="bluefields"><span class="city-dot"></span> Bluefields</li>
+                        </ul>
+                        <p class="legend-note">Silueta basada en la frontera del país; cada punto corresponde a las coordenadas de la ciudad indicada.</p>
+                    </aside>
+
+                    <div class="map-wrapper">
+                        <header class="map-header">
+                            <h3>Mapa de Nicaragua</h3>
+                            <p>Referencias de presencia en el territorio</p>
+                        </header>
+
+                        <div class="map-container map-container--static">
+                            <!-- Silueta y puntos: misma proyección equirectangular sobre el polígono oficial (GeoJSON NIC) -->
+                            <svg class="nic-map-svg" viewBox="0 0 1000 1150" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="nic-map-title nic-map-desc">
+                                <title id="nic-map-title">Nicaragua — puntos de cobertura</title>
+                                <desc id="nic-map-desc">Mapa esquemático estático con silueta del país y marcadores por ciudad.</desc>
+                                <defs>
+                                    <linearGradient id="ni-silhouette-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" stop-color="#161616"/>
+                                        <stop offset="100%" stop-color="#0c0c0c"/>
+                                    </linearGradient>
+                                    <filter id="ni-glow" x="-50%" y="-50%" width="200%" height="200%">
+                                        <feGaussianBlur stdDeviation="2" result="blur"/>
+                                        <feMerge>
+                                            <feMergeNode in="blur"/>
+                                            <feMergeNode in="SourceGraphic"/>
+                                        </feMerge>
+                                    </filter>
+                                </defs>
+                                <rect width="100%" height="100%" fill="#060606"/>
+                                <path
+                                    class="map-silhouette"
+                                    fill="url(#ni-silhouette-fill)"
+                                    stroke="#2a2a2a"
+                                    stroke-width="1.25"
+                                    d="M 434.63 1040.58 L 360.41 958.33 L 260.14 852.99 L 212.91 764.98 L 122.48 682.91 L 15.00 564.98 L 38.82 524.61 L 74.24 563.91 L 90.48 545.46 L 157.18 534.73 L 184.04 475.09 L 215.53 472.77 L 210.96 344.37 L 261.25 338.19 L 305.99 340.06 L 352.31 270.38 L 415.59 323.16 L 437.61 290.78 L 477.14 259.72 L 552.02 187.83 L 555.59 134.08 L 576.18 136.34 L 603.70 73.95 L 626.11 66.35 L 662.68 106.25 L 705.64 118.05 L 753.05 84.85 L 807.25 84.67 L 881.73 50.56 L 911.46 15.00 L 985.00 20.34 L 966.55 45.39 L 955.62 103.68 L 977.51 199.23 L 928.09 288.17 L 905.06 393.23 L 898.11 508.29 L 909.63 575.59 L 915.04 693.14 L 882.26 718.79 L 862.20 830.47 L 876.95 899.43 L 833.05 966.20 L 843.03 1036.77 L 875.93 1079.66 L 824.56 1135.00 L 761.24 1117.61 L 725.68 1063.88 L 657.64 1042.09 L 608.31 1076.13 L 466.96 1006.98 L 434.63 1040.58 Z"/>
+                                <!-- Coordenadas WGS84 → mismo sistema que la silueta (-87.668… −83.147 lon, 10.727… 15.016 lat) -->
+                                <g class="map-markers" aria-hidden="true">
+                                    <g class="map-marker" data-city="chinandega" transform="translate(130.27 638.18)">
+                                        <circle class="map-marker-pulse" cx="0" cy="0" r="10" fill="none" stroke="#FFCC00" stroke-width="1.75"/>
+                                        <circle class="map-marker-dot" cx="0" cy="0" r="7" fill="#FFCC00" filter="url(#ni-glow)"/>
+                                        <title>Chinandega</title>
+                                    </g>
+                                    <g class="map-marker" data-city="leon" transform="translate(184.81 689.12)">
+                                        <circle class="map-marker-pulse" cx="0" cy="0" r="10" fill="none" stroke="#FFCC00" stroke-width="1.75"/>
+                                        <circle class="map-marker-dot" cx="0" cy="0" r="7" fill="#FFCC00" filter="url(#ni-glow)"/>
+                                        <title>León</title>
+                                    </g>
+                                    <g class="map-marker" data-city="managua" transform="translate(319.02 766.95)">
+                                        <circle class="map-marker-pulse" cx="0" cy="0" r="10" fill="none" stroke="#FFCC00" stroke-width="1.75"/>
+                                        <circle class="map-marker-dot" cx="0" cy="0" r="7" fill="#FFCC00" filter="url(#ni-glow)"/>
+                                        <title>Managua</title>
+                                    </g>
+                                    <g class="map-marker" data-city="esteli" transform="translate(297.06 517.47)">
+                                        <circle class="map-marker-pulse" cx="0" cy="0" r="10" fill="none" stroke="#FFCC00" stroke-width="1.75"/>
+                                        <circle class="map-marker-dot" cx="0" cy="0" r="7" fill="#FFCC00" filter="url(#ni-glow)"/>
+                                        <title>Estelí</title>
+                                    </g>
+                                    <g class="map-marker" data-city="matagalpa" transform="translate(390.83 563.21)">
+                                        <circle class="map-marker-pulse" cx="0" cy="0" r="10" fill="none" stroke="#FFCC00" stroke-width="1.75"/>
+                                        <circle class="map-marker-dot" cx="0" cy="0" r="7" fill="#FFCC00" filter="url(#ni-glow)"/>
+                                        <title>Matagalpa</title>
+                                    </g>
+                                    <g class="map-marker" data-city="juigalpa" transform="translate(505.27 780.82)">
+                                        <circle class="map-marker-pulse" cx="0" cy="0" r="10" fill="none" stroke="#FFCC00" stroke-width="1.75"/>
+                                        <circle class="map-marker-dot" cx="0" cy="0" r="7" fill="#FFCC00" filter="url(#ni-glow)"/>
+                                        <title>Juigalpa (Chontales)</title>
+                                    </g>
+                                    <g class="map-marker" data-city="bluefields" transform="translate(853.47 799.10)">
+                                        <circle class="map-marker-pulse" cx="0" cy="0" r="10" fill="none" stroke="#FFCC00" stroke-width="1.75"/>
+                                        <circle class="map-marker-dot" cx="0" cy="0" r="7" fill="#FFCC00" filter="url(#ni-glow)"/>
+                                        <title>Bluefields</title>
+                                    </g>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Catálogo tipo tienda: paquetes completos + productos sueltos (vistas; sin checkout) -->
+        <section id="catalogo" class="catalog-section">
+            <div class="container">
+                <h2 class="section-title">Tienda <span>AL-Tecnology</span></h2>
+                <p class="section-lead">Paquetes listos para trabajar y equipamiento por separado. Los precios son referencia de campaña; la cotización final la confirma un asesor.</p>
+
+                <div class="catalog-mode-toggle" role="tablist" aria-label="Tipo de catálogo">
+                    <button type="button" class="catalog-mode-btn active" role="tab" aria-selected="true" aria-controls="catalog-packages" id="tab-packages" data-catalog-mode="packages">Paquetes completos</button>
+                    <button type="button" class="catalog-mode-btn" role="tab" aria-selected="false" aria-controls="catalog-items" id="tab-items" data-catalog-mode="items">Productos individuales</button>
+                </div>
+
+                <div id="catalog-packages" class="catalog-panel is-active" role="tabpanel" aria-labelledby="tab-packages">
+                    <div class="package-group">
+                        <h3 class="package-group-title">Restaurantes</h3>
+                        <div class="package-grid">
+                            <article class="package-card package-card--orange">
+                                <span class="package-badge">Comandero móvil</span>
+                                <div class="package-card__body">
+                                    <h4 class="package-card__name">Paquete económico + comandero móvil</h4>
+                                    <p class="package-price"><span class="package-price__currency">$</span>750<span class="package-price__usd"> USD</span></p>
+                                    <p class="package-pay">Pago único</p>
+                                    <ul class="package-list">
+                                        <li>PC de escritorio con monitor estándar</li>
+                                        <li>Impresora térmica para barra</li>
+                                        <li>Impresora térmica para cocina</li>
+                                        <li>Software para PC</li>
+                                        <li>Aplicación Android para comandero móvil</li>
+                                        <li>Cableado de red</li>
+                                        <li>Router</li>
+                                    </ul>
+                                </div>
+                                <a href="#contacto" class="btn-quote" data-quote-value="pk-rest-eco">Solicitar cotización</a>
+                            </article>
+
+                            <article class="package-card package-card--green">
+                                <span class="package-badge">Estándar</span>
+                                <div class="package-card__body">
+                                    <h4 class="package-card__name">Paquete estándar restaurante</h4>
+                                    <p class="package-price"><span class="package-price__currency">$</span>950<span class="package-price__usd"> USD</span></p>
+                                    <p class="package-pay">Pago único</p>
+                                    <ul class="package-list">
+                                        <li>PC de escritorio</li>
+                                        <li>Software</li>
+                                        <li>2 impresoras térmicas</li>
+                                        <li>Batería de respaldo (UPS)</li>
+                                        <li>Caja de efectivo</li>
+                                        <li>Router</li>
+                                        <li>Cableado de red</li>
+                                        <li>Aplicación para Android</li>
+                                    </ul>
+                                </div>
+                                <a href="#contacto" class="btn-quote" data-quote-value="pk-rest-std">Solicitar cotización</a>
+                            </article>
+
+                            <article class="package-card package-card--red">
+                                <span class="package-badge">Monitor táctil</span>
+                                <div class="package-card__body">
+                                    <h4 class="package-card__name">Paquete táctil restaurante</h4>
+                                    <p class="package-price"><span class="package-price__currency">$</span>1,150<span class="package-price__usd"> USD</span></p>
+                                    <p class="package-pay">Pago único</p>
+                                    <ul class="package-list">
+                                        <li>PC de escritorio con monitor táctil</li>
+                                        <li>Software</li>
+                                        <li>2 impresoras térmicas</li>
+                                        <li>Batería de respaldo (UPS)</li>
+                                        <li>Caja de efectivo</li>
+                                        <li>Router</li>
+                                        <li>Cableado de red</li>
+                                        <li>Aplicación para Android</li>
+                                    </ul>
+                                </div>
+                                <a href="#contacto" class="btn-quote" data-quote-value="pk-rest-tac">Solicitar cotización</a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="package-group">
+                        <h3 class="package-group-title">Comercio y servicios <span class="package-group-note">(tiendas, centro de belleza, etc.)</span></h3>
+                        <div class="package-grid package-grid--three">
+                            <article class="package-card package-card--cyan">
+                                <span class="package-badge">Paquete #1</span>
+                                <div class="package-card__body">
+                                    <h4 class="package-card__name">Base PC + sistema</h4>
+                                    <p class="package-price"><span class="package-price__currency">$</span>450<span class="package-price__usd"> USD</span></p>
+                                    <p class="package-pay">Pago único</p>
+                                    <ul class="package-list">
+                                        <li>PC de escritorio</li>
+                                        <li>Sistema (software)</li>
+                                    </ul>
+                                </div>
+                                <a href="#contacto" class="btn-quote" data-quote-value="pk-com-450">Solicitar cotización</a>
+                            </article>
+
+                            <article class="package-card package-card--rose">
+                                <span class="package-badge">Paquete #2</span>
+                                <div class="package-card__body">
+                                    <h4 class="package-card__name">Intermedio</h4>
+                                    <p class="package-price"><span class="package-price__currency">$</span>610<span class="package-price__usd"> USD</span></p>
+                                    <p class="package-pay">Pago único</p>
+                                    <ul class="package-list">
+                                        <li>PC de escritorio</li>
+                                        <li>Sistema</li>
+                                        <li>Lector de códigos</li>
+                                        <li>Impresora térmica</li>
+                                    </ul>
+                                </div>
+                                <a href="#contacto" class="btn-quote" data-quote-value="pk-com-610">Solicitar cotización</a>
+                            </article>
+
+                            <article class="package-card package-card--forest">
+                                <span class="package-badge">Paquete #3</span>
+                                <div class="package-card__body">
+                                    <h4 class="package-card__name">Completo</h4>
+                                    <p class="package-price"><span class="package-price__currency">$</span>750<span class="package-price__usd"> USD</span></p>
+                                    <p class="package-pay">Pago único</p>
+                                    <ul class="package-list">
+                                        <li>PC de escritorio</li>
+                                        <li>Sistema</li>
+                                        <li>Lector de códigos</li>
+                                        <li>Impresora térmica</li>
+                                        <li>Batería (UPS)</li>
+                                        <li>Caja de efectivo</li>
+                                    </ul>
+                                </div>
+                                <a href="#contacto" class="btn-quote" data-quote-value="pk-com-750">Solicitar cotización</a>
+                            </article>
+                        </div>
+                        <p class="package-alt-note">Otras configuraciones de paquetes (por ejemplo referencias $600 / $720 / $850 según campaña) las confirmamos al cotizar.</p>
+                    </div>
+
+                    <p class="catalog-disclaimer">* Los precios de paquetes incluyen instalación, soporte y entrenamiento. * Lo único adicional habitual es transporte según zona.</p>
+                </div>
+
+                <div id="catalog-items" class="catalog-panel" role="tabpanel" aria-labelledby="tab-items" hidden>
+                    <p class="catalog-photo-note">Las fotos son <strong>referencias ilustrativas</strong>; marca, modelo y acabado pueden variar según disponibilidad.</p>
+                    <div id="api-catalog-status" class="catalog-api-status" hidden></div>
+                    <div id="api-catalog-grid" class="product-grid product-grid--catalog api-catalog-grid"></div>
+                    <div class="product-grid product-grid--catalog">
+                        <article class="product-card product-card--shop" data-category="software">
+                            <figure class="product-card__figure">
+                                <img src="assets/catalog/akasia.jpg" alt="Referencia: pantalla con panel de gestión y código en portátil" width="900" height="563" loading="lazy" decoding="async">
+                                <figcaption class="product-card__caption">Referencia ilustrativa — software de gestión.</figcaption>
+                            </figure>
+                            <div class="product-card__body">
+                                <span class="card-tag">Software</span>
+                                <h3>Sistema de facturación Akasia punto de venta</h3>
+                                <p>Software de facturación y gestión para mostrador; ideal para combinarlo con tu hardware.</p>
+                                <a href="#contacto" class="btn-quote btn-quote--inline" data-quote-value="sw-akasia">Cotizar</a>
+                            </div>
+                        </article>
+
+                        <article class="product-card product-card--shop product-card--wide" data-category="hardware">
+                            <figure class="product-card__figure">
+                                <img src="assets/catalog/pc-completa.png" alt="PC de escritorio: monitor, torre compacta, teclado y mouse — referencia de catálogo" width="1200" height="800" loading="lazy" decoding="async">
+                                <figcaption class="product-card__caption">Referencia visual; marca y modelo final según disponibilidad (p. ej. HP, Dell u otras equivalentes).</figcaption>
+                            </figure>
+                            <div class="product-card__body">
+                                <span class="card-tag">Hardware · PC completa</span>
+                                <h3>PC de escritorio completa</h3>
+                                <ul class="product-specs">
+                                    <li>CPU mini HP seminuevo</li>
+                                    <li>Intel Core i5 6.ª gen.</li>
+                                    <li>240 GB SSD</li>
+                                    <li>8 GB RAM</li>
+                                    <li>Monitor Hikvision nuevo 22″</li>
+                                    <li>Combo mouse y teclado</li>
+                                    <li>Antena Wi‑Fi</li>
+                                </ul>
+                                <a href="#contacto" class="btn-quote btn-quote--inline" data-quote-value="hw-pc-completa">Cotizar</a>
+                            </div>
+                        </article>
+
+                        <article class="product-card product-card--shop" data-category="hardware">
+                            <figure class="product-card__figure">
+                                <img src="assets/catalog/impresora-termica.png" alt="Impresora térmica 80 mm para tickets y comandas" width="1000" height="1000" loading="lazy" decoding="async">
+                                <figcaption class="product-card__caption">Referencia visual de impresora térmica 80 mm; modelo según stock.</figcaption>
+                            </figure>
+                            <div class="product-card__body">
+                                <span class="card-tag">Hardware</span>
+                                <h3>Impresora térmica 80&nbsp;mm</h3>
+                                <p>Impresión de tickets y comandas en formato estándar 80&nbsp;mm.</p>
+                                <a href="#contacto" class="btn-quote btn-quote--inline" data-quote-value="hw-imp-80">Cotizar</a>
+                            </div>
+                        </article>
+
+                        <article class="product-card product-card--shop" data-category="hardware">
+                            <figure class="product-card__figure">
+                                <img src="assets/catalog/cajon-efectivo.png" alt="Cajón de efectivo metálico abierto con compartimentos para billetes y monedas" width="1000" height="1000" loading="lazy" decoding="async">
+                                <figcaption class="product-card__caption">Referencia visual tipo AO-CD-1004 (5 billetes / 8 monedas); modelo según stock.</figcaption>
+                            </figure>
+                            <div class="product-card__body">
+                                <span class="card-tag">Hardware</span>
+                                <h3>Cajón de efectivo AO-CD-1004</h3>
+                                <p>5 compartimentos para billetes y 8 para monedas.</p>
+                                <a href="#contacto" class="btn-quote btn-quote--inline" data-quote-value="hw-cajon-aocd">Cotizar</a>
+                            </div>
+                        </article>
+
+                        <article class="product-card product-card--shop" data-category="hardware">
+                            <figure class="product-card__figure">
+                                <img src="assets/catalog/ups-forza.png" alt="UPS Forza 500 VA con embalaje — batería de respaldo" width="1000" height="1000" loading="lazy" decoding="async">
+                                <figcaption class="product-card__caption">Referencia visual Forza Power Technologies (p. ej. línea NT-511 500 VA); incluye embalaje en foto.</figcaption>
+                            </figure>
+                            <div class="product-card__body">
+                                <span class="card-tag">Hardware</span>
+                                <h3>Batería de respaldo Forza 500&nbsp;VA</h3>
+                                <p>UPS para proteger PC y periféricos ante fluctuaciones de energía.</p>
+                                <a href="#contacto" class="btn-quote btn-quote--inline" data-quote-value="hw-ups-forza500">Cotizar</a>
+                            </div>
+                        </article>
+
+                        <article class="product-card product-card--shop" data-category="hardware">
+                            <figure class="product-card__figure">
+                                <img src="assets/catalog/lector-codigos.jpg" alt="Referencia: escaneo de código de barras en tienda" width="900" height="563" loading="lazy" decoding="async">
+                                <figcaption class="product-card__caption">Referencia ilustrativa — lectura de códigos en mostrador.</figcaption>
+                            </figure>
+                            <div class="product-card__body">
+                                <span class="card-tag">Hardware</span>
+                                <h3>Lector OCOM omnidireccional</h3>
+                                <p>Lector de códigos de barras omnidireccional para mostrador.</p>
+                                <a href="#contacto" class="btn-quote btn-quote--inline" data-quote-value="hw-lector-ocom">Cotizar</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-area">
+            <div class="container">
+                <div class="form-card">
+                    <h2>Solicitar <span>cotización</span></h2>
+                    <p class="form-subtitle">Déjanos tus datos y un especialista te contactará en menos de 24 horas.</p>
+
+                    <form id="leadForm" action="#" method="POST" novalidate>
+                        <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="empresa">Nombre de la empresa</label>
+                                <input type="text" id="empresa" name="empresa" placeholder="Ej. Pulpería La Bendición" required autocomplete="organization">
+                            </div>
+                            <div class="input-group">
+                                <label for="nombre">Nombre de contacto</label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required autocomplete="name">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="email">Correo electrónico</label>
+                                <input type="email" id="email" name="email" placeholder="correo@empresa.com" required autocomplete="email">
+                            </div>
+                            <div class="input-group">
+                                <label for="tipo_empresa">Tipo de negocio</label>
+                                <select id="tipo_empresa" name="tipo_empresa" required>
+                                    <option value="" disabled selected>Cargando opciones…</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="whatsapp">WhatsApp</label>
+                                <input type="tel" id="whatsapp" name="whatsapp" placeholder="+505 0000 0000" required autocomplete="tel">
+                            </div>
+                            <div class="input-group">
+                                <label for="sistema">Producto o paquete de interés</label>
+                                <select id="sistema" name="sistema" required>
+                                    <option value="" disabled selected>Selecciona una opción</option>
+                                    <optgroup label="Paquetes · Restaurantes">
+                                        <option value="pk-rest-eco">Paquete económico + comandero móvil ($750)</option>
+                                        <option value="pk-rest-std">Paquete estándar restaurante ($950)</option>
+                                        <option value="pk-rest-tac">Paquete táctil restaurante ($1,150)</option>
+                                    </optgroup>
+                                    <optgroup label="Paquetes · Comercio y servicios">
+                                        <option value="pk-com-450">Paquete #1 — PC + sistema ($450)</option>
+                                        <option value="pk-com-610">Paquete #2 — + lector e impresora ($610)</option>
+                                        <option value="pk-com-750">Paquete #3 — completo ($750)</option>
+                                    </optgroup>
+                                    <optgroup label="Productos individuales">
+                                        <option value="sw-akasia">Akasia — sistema de facturación</option>
+                                        <option value="hw-pc-completa">PC de escritorio completa (mini PC, monitor, kit — según specs)</option>
+                                        <option value="hw-imp-80">Impresora térmica 80 mm</option>
+                                        <option value="hw-cajon-aocd">Cajón de efectivo AO-CD-1004</option>
+                                        <option value="hw-ups-forza500">UPS Forza 500 VA</option>
+                                        <option value="hw-lector-ocom">Lector OCOM omnidireccional</option>
+                                    </optgroup>
+                                    <optgroup label="Otros">
+                                        <option value="varios">Varios / armar kit a medida</option>
+                                    </optgroup>
+                                    <optgroup id="sistema-api-group" label="Catálogo en línea" hidden></optgroup>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-submit" id="leadSubmitBtn">Enviar solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <p class="footer-logo">AL-<span>TECNOLOGY</span> Nicaragua</p>
+                <p class="footer-tagline">Sistemas POS, instalación y soporte en todo el país.</p>
+            </div>
+            <div class="footer-contact">
+                <h2 class="footer-heading">Ubicación y contacto</h2>
+                <div class="footer-row">
+                    <svg class="footer-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+                    <address class="footer-address">
+                        Managua: desde los semáforos de ENEL Central 1 hacia el lago, detrás del PALI.<br>
+                        Managua, Nicaragua
+                    </address>
+                </div>
+                <div class="footer-row">
+                    <svg class="footer-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.608-1.288.608-.804 0-2.485-.448-4.93-2.892C5.723 11.723 5 9.955 5 9.151c0-.519.232-1.006.608-1.288l1.293-.97c.362-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                    <div class="footer-row__body">
+                        <span class="footer-label">Tel. / WhatsApp</span>
+                        <a href="tel:+50577217529">+505 7721 7529</a>
+                    </div>
+                </div>
+                <div class="footer-row">
+                    <svg class="footer-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+                    <div class="footer-row__body">
+                        <span class="footer-label">Correo</span>
+                        <a href="mailto:altechnology.2022@gmail.com">altechnology.2022@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-social">
+                <h2 class="footer-heading">Redes sociales</h2>
+                <ul class="footer-social-list">
+                    <li>
+                        <a href="https://www.facebook.com/ALTECNOLOGY.NICARAGUA.INSTALACION.SISTEMAS" target="_blank" rel="noopener noreferrer" class="footer-social-link">
+                            <svg class="footer-icon footer-icon--social" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            <span>Facebook</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.instagram.com/al_tecnology_nic/" target="_blank" rel="noopener noreferrer" class="footer-social-link">
+                            <svg class="footer-icon footer-icon--social" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 7.052 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-7.052.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                            <span>Instagram — @al_tecnology_nic</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.tiktok.com/@altecnology" target="_blank" rel="noopener noreferrer" class="footer-social-link">
+                            <svg class="footer-icon footer-icon--social" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.3-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48.04 2.96-.04 4.44-.44-.09-.89-.17-1.34-.26-.76-.17-1.53-.03-2.22.26-.74.31-1.39.82-1.81 1.51-.42.69-.61 1.52-.54 2.34.07.87.42 1.71 1.03 2.34.61.63 1.43 1.03 2.31 1.13 1.05.11 2.14-.09 3.06-.63.93-.54 1.63-1.41 1.94-2.43.22-.71.31-1.46.31-2.21.02-4.06-.01-8.11.02-12.17z"/></svg>
+                            <span>TikTok — @altecnology</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p class="footer-copy">© 2026 <strong>AL-Tecnology Nicaragua</strong>. Todos los derechos reservados.</p>
+            <p class="footer-copy-muted">Innovación en punto de venta para el comercio local.</p>
+        </div>
+    </footer>
+
+    <script src="api.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
